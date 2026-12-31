@@ -910,3 +910,47 @@ grid-template-columns:1fr;
 }
 
 }
+
+
+/* Degree show 2026 */
+.degree-feature{grid-template-columns:1fr 1fr;gap:clamp(22px,5vw,60px);align-items:center;}
+.degree-feature-image{display:block;overflow:hidden;border-radius:var(--radius);background:var(--banner-bg);}
+.degree-feature-image img{width:100%;height:auto;max-height:550px;object-fit:cover;object-position:center 56%;display:block;transition:transform .3s ease;}
+.degree-feature-image:hover img{transform:scale(1.025);}
+.degree-feature .exhibition-info p:not(.exhibition-date){line-height:1.65;color:var(--muted);max-width:490px;}
+.degree-feature .exhibition-info .button{margin-top:12px;}
+.degree-archive-image img{object-position:center 62%;}
+.degree-page{max-width:1000px;}
+.degree-breadcrumb{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:13px;margin-top:24px;flex-wrap:wrap;}
+.degree-breadcrumb a{color:inherit;}
+.degree-title{margin:36px auto 45px;}
+.degree-title h1{font-size:clamp(32px,4vw,48px);font-weight:550;letter-spacing:-.025em;}
+.degree-title p:last-child{font-size:16px;}
+.degree-intro{display:grid;grid-template-columns:1fr .85fr;align-items:center;gap:clamp(24px,5vw,55px);}
+.degree-page figure{margin:0;min-width:0;}
+.degree-page img{width:100%;height:auto;display:block;border-radius:var(--radius);}
+.degree-hero img{max-height:680px;object-fit:contain;background:var(--banner-bg);}
+.degree-page figcaption{font-size:13px;color:var(--muted);line-height:1.5;margin-top:10px;}
+.degree-copy h2{font-size:24px;font-weight:550;margin:0 0 16px;}
+.degree-copy p{color:var(--muted);line-height:1.7;font-size:15px;}
+.degree-gallery{margin:56px 0;display:grid;grid-template-columns:1fr 1fr;gap:28px 20px;align-items:start;}
+.degree-wide{grid-column:1/-1;}
+.degree-gallery > .degree-wide img{max-height:700px;object-fit:contain;background:var(--banner-bg);}
+.degree-gallery > figure:not(.degree-wide) img{aspect-ratio:3/4;object-fit:cover;object-position:center 62%;}
+.degree-gallery .degree-gallery-heading{font-size:23px;font-weight:550;margin:12px 0 0;}
+@media(max-width:800px){
+.degree-feature,.degree-intro{grid-template-columns:1fr;gap:22px;}
+.degree-feature .exhibition-info p:not(.exhibition-date){margin-left:auto;margin-right:auto;}
+.degree-feature-image{max-width:480px;margin:0 auto;}
+.degree-title{margin:26px auto 30px;}
+.degree-gallery{gap:20px 12px;margin:38px 0;}
+.degree-copy h2{font-size:22px;}
+}
+@media(max-width:480px){
+.header-inner{flex-wrap:wrap;justify-content:center;gap:5px;padding:5px 12px 10px;}
+.logo img{height:47px;}
+.nav{width:100%;justify-content:center;flex-wrap:wrap;gap:8px 12px;}
+.nav a{font-size:12px;}
+.degree-gallery{grid-template-columns:1fr;}
+.degree-gallery > figure:not(.degree-wide) img{aspect-ratio:auto;object-fit:contain;}
+}
