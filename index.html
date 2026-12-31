@@ -72,6 +72,35 @@
 
 </section>
 
+<div id="current-winter-exhibition">
+<section class="topline">
+<h1>Currently Exhibiting</h1>
+</section>
+
+<section class="exhibition-feature winter-feature" aria-labelledby="winter-exhibition-title">
+<div class="winter-show-media">
+<a class="winter-show-main" href="images/zillah-bell-winter-2026/gallery-display.jpg" aria-label="View the main gallery photograph at full size">
+<img src="images/zillah-bell-winter-2026/gallery-display.jpg" alt="Two ceramic vessels by Lewis Mason displayed side by side on a wooden table at Zillah Bell Gallery" loading="lazy" width="1152" height="1536">
+</a>
+<div class="winter-show-thumbnails">
+<a href="images/zillah-bell-winter-2026/gallery-view-1.jpg" aria-label="View the first alternative gallery photograph at full size">
+<img src="images/zillah-bell-winter-2026/gallery-view-1.jpg" alt="Front view of the two ceramic vessels in the gallery" loading="lazy" width="1152" height="1536">
+</a>
+<a href="images/zillah-bell-winter-2026/gallery-view-2.jpg" aria-label="View the second alternative gallery photograph at full size">
+<img src="images/zillah-bell-winter-2026/gallery-view-2.jpg" alt="Angled view of the two ceramic vessels on display" loading="lazy" width="1152" height="1536">
+</a>
+</div>
+</div>
+<div class="exhibition-info">
+<p class="exhibition-date">November 2026 – 31 January 2027</p>
+<h2 id="winter-exhibition-title">Zillah Bell Gallery — Winter Exhibition</h2>
+<p>Two of my wheel-thrown ceramic vessels are currently on display as part of Zillah Bell Gallery’s Winter Exhibition in Thirsk. Both pieces are available to purchase directly through the gallery, subject to availability.</p>
+<p class="muted">15 Kirkgate, Thirsk, North Yorkshire, YO7 1PQ</p>
+<a class="button" href="https://www.zillahbellgallery.co.uk/pages/contact" target="_blank" rel="noopener">Contact the gallery</a>
+</div>
+</section>
+</div>
+
 <section class="topline">
 <h1>Latest Exhibition</h1>
 </section>
@@ -172,6 +201,11 @@ Instagram
 <script>
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// The current exhibition feature expires after the final day of January 2027 (UK time).
+if (Date.now() >= Date.parse("2027-02-01T00:00:00Z")) {
+  document.getElementById("current-winter-exhibition").hidden = true;
+}
 
 window.addEventListener("load", () => {
 document.body.classList.add("loaded");
